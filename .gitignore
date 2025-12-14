@@ -1,0 +1,110 @@
+## ====================
+## .NET (C#) - Recomendado 2025
+## ====================
+
+# Carpetas de build y binarios
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Aa]rchive/
+[Bb]uild/
+[Dd]ebug[Pp]ublic/
+[Rr]elease[Pp]ublic/
+
+# Carpetas de paquetes NuGet
+packages/
+*.nupkg
+# La carpeta global de paquetes (si usas PackageReference no la necesitas)
+NuGetPackages/
+
+# Archivos de solución y proyecto generados
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Visual Studio / Rider / VS Code
+.idea/
+.vscode/
+*.vsidx
+*.suo
+*.user
+*.userprefs
+*.vspscc
+*.vssscc
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+*.pubxml
+*.publishproj
+
+# Archivos de configuración local (appsettings secrets, claves, etc.)
+appsettings.*.json
+appsettings.Local.json
+secrets.json
+
+# Archivos de entorno
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Archivos de pruebas y cobertura
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Rider (JetBrains)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Archivos de respaldo y temporales
+*~
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos de publicación (Azure, IIS, etc.)
+/[Pp]ublish/
+publish/
+*.pubxml
+*.azurePubxml
+
+# SQLite (si usas base de datos local)
+*.db
+*.sqlite
+*.sqlite3
+
+# Opcional: si usas Docker localmente
+.docker/
+docker-compose.override.yml
